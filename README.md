@@ -1,84 +1,84 @@
-\# 📊 Sales Dashboard | Power BI
+## 📊 Sales Dashboard | Power BI
 
 
 
-Bu proje, veri görselleştirme becerilerimi sergilemek ve modern iş zekası (BI) raporlama tekniklerini uygulamak amacıyla geliştirilmiş kapsamlı bir \*\*Satış Analizi Dashboard\*\* çalışmasıdır.
+Bu proje, veri görselleştirme becerilerimi sergilemek ve modern iş zekası (BI) raporlama tekniklerini uygulamak amacıyla geliştirilmiş kapsamlı bir **Satış Analizi Dashboard** çalışmasıdır.
 
 
 
-\## 🎥 Proje Önizlemesi
+## 🎥 Proje Önizlemesi
 
 Aşağıdaki animasyonda raporun interaktif özelliklerini ve sayfalar arası geçişleri görebilirsiniz:
 
 
 
-!\[Sales Dashboard Demo](./images/download.gif)
+![Sales Dashboard Demo](./images/download.gif)
 
 
 
-\---
+---
 
 
 
-\## 🚀 Proje Hakkında
+## 🚀 Proje Hakkında
 
-Bu çalışmada kullanılan veri seti yapay zeka yardımıyla oluşturulmuş olup, rapor \*\*4 ana sayfadan\*\* oluşmaktadır:
-
-
-
-\* 📉 \*\*Genel Görünüm:\*\* Şirketin genel performans metrikleri (KPI).
-
-\* 📉 \*\*Müşteri Analizi:\*\* Müşteri segmentasyonu ve satın alma davranışları.
-
-\* 📉 \*\*Ürün Analizi:\*\* En çok satan ürün grupları ve ürün bazlı kârlılık.
-
-\* 📉 \*\*Bölge Analizi:\*\* Coğrafi performans ve lokasyon bazlı satış trendleri.
+Bu çalışmada kullanılan veri seti yapay zeka yardımıyla oluşturulmuş olup, rapor **4 ana sayfadan** oluşmaktadır:
 
 
 
-\## 🔧 Teknik Detaylar \& Mimari
+* 📉 **Genel Görünüm:** Şirketin genel performans metrikleri (KPI).
+
+* 📉 **Müşteri Analizi:** Müşteri segmentasyonu ve satın alma davranışları.
+
+* 📉 **Ürün Analizi:** En çok satan ürün grupları ve ürün bazlı kârlılık.
+
+* 📉 **Bölge Analizi:** Coğrafi performans ve lokasyon bazlı satış trendleri.
 
 
 
-\### Veri Modelleme (Star Schema)
-
-Proje kapsamında veriler, performans ve ölçeklenebilirlik için \*\*Yıldız Şeması (Star Schema)\*\* mimarisine uygun olarak modellenmiştir.
+## 🔧 Teknik Detaylar & Mimari
 
 
 
-\* \*\*Fact Table:\*\* Satış işlemlerini içeren ana tablo (İşlem verileri).
+### Veri Modelleme (Star Schema)
 
-\* \*\*Dimension Tables:\*\* Ürün, Müşteri ve Bölge tabloları.
-
-\* \*\*Time Intelligence:\*\* Zaman bazlı analizler için özel takvim tablosu.
+Proje kapsamında veriler, performans ve ölçeklenebilirlik için **Yıldız Şeması (Star Schema)** mimarisine uygun olarak modellenmiştir.
 
 
 
-\### Kullanılan Özellikler
+* **Fact Table:** Satış işlemlerini içeren ana tablo (İşlem verileri).
 
-\* \*\*DAX Hesaplamaları:\*\* Satış tutarı, maliyet, kârlılık, büyüme oranı (YoY/MoM) gibi dinamik hesaplamalar.
+* **Dimension Tables:** Ürün, Müşteri ve Bölge tabloları.
 
-\* \*\*Bookmark \& Selection:\*\* Sayfalar arası akıcı geçişler ve dinamik görünümler.
-
-\* \*\*Dinamik Parametreler:\*\* Kullanıcı tercihlerine göre değişen rapor metrikleri.
+* **Time Intelligence:** Zaman bazlı analizler için özel takvim tablosu.
 
 
 
-\## 🛠️ Kurulum ve Kullanım
+### Kullanılan Özellikler
 
-1\. Bilgisayarınızda \*\*Power BI Desktop\*\* yüklü olduğundan emin olun.
+* **DAX Hesaplamaları:** Satış tutarı, maliyet, kârlılık, büyüme oranı (YoY/MoM) gibi dinamik hesaplamalar.
 
-2\. Bu repoyu klonlayın veya `.pbix` uzantılı dosyayı indirin.
+* **Bookmark & Selection:** Sayfalar arası akıcı geçişler ve dinamik görünümler.
 
-3\. Dosyayı açarak veri modelini, DAX formüllerini ve görselleştirme tekniklerini inceleyebilirsiniz.
-
-
-
-\---
+* **Dinamik Parametreler:** Kullanıcı tercihlerine göre değişen rapor metrikleri.
 
 
 
-\## 📂 Klasör Yapısı
+## 🛠️ Kurulum ve Kullanım
+
+1. Bilgisayarınızda **Power BI Desktop** yüklü olduğundan emin olun.
+
+2. Bu repoyu klonlayın veya `.pbix` uzantılı dosyayı indirin.
+
+3. Dosyayı açarak veri modelini, DAX formüllerini ve görselleştirme tekniklerini inceleyebilirsiniz.
+
+
+
+---
+
+
+
+## 📂 Klasör Yapısı
 
 Proje dosyaları aşağıdaki hiyerarşiye göre düzenlenmiştir:
 
@@ -92,7 +92,7 @@ Proje dosyaları aşağıdaki hiyerarşiye göre düzenlenmiştir:
 
 │   └── download.gif
 
-├── PowerBI\_Report/     # .pbix uzantılı Power BI rapor dosyası
+├── PowerBI_Report/     # .pbix uzantılı Power BI rapor dosyası
 
 └── README.md           # Proje açıklamaları
 
